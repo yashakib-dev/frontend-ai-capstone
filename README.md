@@ -4,6 +4,16 @@
 
 This repository contains my capstone project for the Frontend AI Engineering track.
 
+## Project
+
+[One-sentence description of the app and who it’s for.]
+
+**Planned features:**
+
+- [Core feature or user workflow]
+- [Secondary feature]
+- [Additional feature]
+
 ## Tech Stack
 
 - React
